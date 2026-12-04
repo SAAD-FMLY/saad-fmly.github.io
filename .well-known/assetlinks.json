@@ -1,9 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.saadfmly.forkliftsiseavi",
-        "sha256_cert_fingerprints": ["DA:0A:49:8B:CE:64:A3:36:A4:AC:F7:3B:AA:8C:2D:E4:1F:EF:17:67:A1:9F:71:31:00:04:9D:E7:6A:FD:44:D1"]
-      }
-    }]
-
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.saadfmly.forkliftsiseavi",
+    "sha256_cert_fingerprints": [
+      "DA:0A:49:8B:CE:64:A3:36:A4:AC:F7:3B:AA:8C:2D:E4:1F:EF:17:67:A1:9F:71:31:00:04:9D:E7:6A:FD:44:D1",
+      "6C:36:BB:F8:90:76:09:02:58:36:7A:85:AC:0D:5B:79:66:5D:BA:8C:6E:11:B4:B8:CE:39:CF:91:FC:CB:EE:35"
+    ]
+  }
+}]
